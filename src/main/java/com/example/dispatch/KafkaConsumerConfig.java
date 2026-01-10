@@ -44,7 +44,7 @@ public class KafkaConsumerConfig {
     // Configure JsonDeserializer
     config.put(JsonDeserializer.TRUSTED_PACKAGES, "com.example.dispatch.message");
     config.put(JsonDeserializer.VALUE_DEFAULT_TYPE, "com.example.dispatch.message.OrderCreated");
-    config.put(JsonDeserializer.USE_TYPE_INFO_HEADERS, false);
+    config.put(JsonDeserializer.USE_TYPE_INFO_HEADERS, true);
 
     return new DefaultKafkaConsumerFactory<>(config);
   }
